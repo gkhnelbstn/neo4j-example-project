@@ -1,0 +1,18 @@
+[project]
+name = "neo4j-example-project"
+version = "0.1.0"
+description = "Neo4j graph database learning and application project."
+authors = ["Gökhan Elbistan"]
+
+dependencies = [
+    "neo4j>=5.0",
+    "pandas>=2.0",
+    "jupyter",
+    "kaggle",
+    "python-dotenv",
+    # "fastapi" # can be added later
+    "polars>=0.20.0",
+]
+
+[tool.uv]
+# Custom uv settings can be added here
